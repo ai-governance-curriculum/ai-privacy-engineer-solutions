@@ -368,8 +368,8 @@ artefacts to produce (all stored under `privacy/charter/` in
 the team repository) are:
 
 1. `charter.md` — the team-level charter populated against
-   the template in §2.2. Owner: team lead. Approvers: DPO
-   + AI governance lead. Signed, dated, versioned.
+   the template in §2.2. Owner: team lead. Approvers: DPO +
+   AI governance lead. Signed, dated, versioned.
 2. `evidence-catalogue.csv` — one row per deliverable from
    §2.4; columns: `deliverable_id,path,owner,cadence,
    framework_hooks,last_refresh`. This is the file that

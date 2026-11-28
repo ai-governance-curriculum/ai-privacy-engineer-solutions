@@ -67,8 +67,8 @@ each claim is traceable to an underlying artefact.
    privacy notice; AI-specific disclosure if any.
 9. **Automated-decision disclosure (Art. 22)** — whether the
    system produces decisions with legal or similarly
-   significant effects; if so, logic-summary + significance
-   + consequences.
+   significant effects; if so, logic-summary + significance +
+   consequences.
 10. **Known privacy limitations** — what the controls do not
     cover; residual risks; next planned improvements.
 11. **Change log** — one row per published revision of the
