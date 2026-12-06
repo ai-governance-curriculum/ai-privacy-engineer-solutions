@@ -2,7 +2,7 @@
 
 AI Governance Curriculum · Level 30 · [learning](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning) · [solutions](https://github.com/ai-governance-curriculum/ai-privacy-engineer-solutions)
 
-_Generated 2026-11-29 by `aicg org completeness`._
+_Generated 2026-12-06 by `aicg org completeness`._
 
 **Overall: 94%**
 
@@ -17,8 +17,8 @@ _Generated 2026-11-29 by `aicg org completeness`._
 |---|---|---|---|---|---|---|
 | `mod-101-privacy-frameworks-and-position` | ✅ Complete | 31,778 | 8 | 6 | — | 6/6 |
 | `mod-102-privacy-threat-modelling` | ✅ Complete | 32,775 | 9 | 6 | — | 0/6 |
-| `mod-103-data-governance-and-minimisation` | ✅ Complete | 26,067 | 8 | 6 | — | 6/6 |
-| `mod-104-pii-detection-and-redaction` | ✅ Complete | 24,498 | 10 | 6 | — | 6/6 |
+| `mod-103-data-governance-and-minimisation` | ✅ Complete | 36,155 | 8 | 6 | — | 6/6 |
+| `mod-104-pii-detection-and-redaction` | ✅ Complete | 34,726 | 10 | 6 | — | 6/6 |
 | `mod-105-memorisation-extraction-and-mia` | ✅ Complete | 26,296 | 10 | 7 | — | 7/7 |
 | `mod-106-differential-privacy-engineering` | ✅ Complete | 26,692 | 10 | 8 | — | 8/8 |
 | `mod-107-federated-learning-and-secure-aggregation` | ✅ Complete | 26,851 | 8 | 6 | — | 6/6 |
