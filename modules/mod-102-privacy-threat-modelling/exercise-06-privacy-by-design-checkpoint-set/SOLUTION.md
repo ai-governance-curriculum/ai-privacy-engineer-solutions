@@ -77,16 +77,16 @@ auditable clauses.
 | **6. Visibility and Transparency — Keep it Open** | Information to subjects; third-party transparency | CP-16 Art. 13/14 notice up-to-date; CP-17 model/system card privacy slice; CP-18 sub-processor list current |
 | **7. Respect for User Privacy — Keep it User-Centric** | Subject access, rectification, erasure, objection, portability; subject consultation | CP-19 DSR runbook + SLA; CP-20 subject consultation panel annually; CP-21 opt-out backfill job; CP-22 workforce-subject LIA + Works Council |
 
-ISO 31700-1 clause mapping (indicative, not exhaustive): design
-phase requirements cover CP-01..CP-03; default-settings
-requirements cover CP-04..CP-06; controls-integration cover
-CP-07..CP-09; trade-off records cover CP-10..CP-11; lifecycle
-protection covers CP-12..CP-15; transparency covers CP-16..CP-18;
-subject-rights cover CP-19..CP-22.
-
-<!-- needs-research: cite the specific clause numbers in ISO/IEC
-31700-1:2023 before shipping to learners; the text above uses
-indicative clause groupings. -->
+ISO/IEC 31700-1:2023 is organised as eight clauses, five of
+which carry roughly thirty high-level requirements grouped under
+design, default settings, controls integration, trade-off
+records, lifecycle protection, transparency, and subject-rights
+themes (see the ISO preview at
+<https://webstore.ansi.org/preview-pages/ISO/preview_ISO+31700-1-2023.pdf>).
+The CP-01..CP-22 checkpoints below map to those themes in that
+order; learners should align each checkpoint with the exact
+clause number from a licensed copy of the standard when
+producing an audit-ready crosswalk.
 
 ### 2.2 SDLC checkpoints
 

@@ -21,19 +21,17 @@ the deck:
 - **N — Non-repudiation** — subject is unable to deny an action.
 - **D — Detecting** — the mere existence of a record about a
   subject is observable.
-- **D — Data Disclosure** — personal data is disclosed to an
-  unauthorised party (the LINDDUN 2022/2023 update renamed this
-  from "Disclosure of Information").
+- **D — Data Disclosure** — excessive collection, storage,
+  processing, or sharing of personal data (the 2023 LINDDUN update
+  renamed this category from "Disclosure of Information" and
+  reframed it around data-minimisation rather than STRIDE-style
+  information disclosure — see
+  <https://linddun.org/threat-types/>).
 - **U — Unawareness & Unintervenability** — subject is unaware of
   processing or unable to intervene (access, rectify, object,
   erase, port).
 - **N — Non-compliance** — processing violates a legal, regulatory,
   or policy obligation.
-
-<!-- needs-research: confirm the exact LINDDUN 2022/2023 rename
-("Data Disclosure" vs the original "Disclosure of Information") and
-the current card deck revision number on linddun.org before
-shipping to learners. -->
 
 The assessable output is a directory:
 

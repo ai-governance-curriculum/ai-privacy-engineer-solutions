@@ -23,10 +23,13 @@ vocabularies in one living document so the controller's
 engineering, legal, and auditor audiences all read from the same
 page.
 
-<!-- needs-research: confirm the current PRAM workbook template
-revision (2024/2025 on nist.gov Privacy Framework resource
-repository) before shipping; the crosswalk below is written to
-the workbook shape in effect at the time of drafting. -->
+The crosswalk below is written to the four-worksheet PRAM
+structure published by NIST (Worksheets 1–4: framing,
+assessment, risk prioritisation, control selection) — see
+<https://www.nist.gov/privacy-framework/nist-pram>. NIST has not
+issued a new workbook release since the initial PRAM, so
+learners should pull the workbook direct from that page rather
+than assume a dated local copy.
 
 The assessable output:
 

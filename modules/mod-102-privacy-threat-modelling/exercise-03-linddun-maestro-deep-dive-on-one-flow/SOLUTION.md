@@ -17,11 +17,11 @@ rather than modelled as a single bubble. The combination
 ("LINDDUN on a MAESTRO layer cake") is what the practitioner
 community calls the deep-dive variant.
 
-<!-- needs-research: confirm the public source and current revision
-of the MAESTRO 7-layer model (CSA / Ken Huang, 2024) and the
-preferred canonical citation before shipping to learners. The
-exercise uses the practitioner-common 7-layer form; a minor
-re-labelling is possible. -->
+MAESTRO was introduced by Ken Huang on the Cloud Security
+Alliance blog in February 2025 — see
+<https://cloudsecurityalliance.org/blog/2025/02/06/agentic-ai-threat-modeling-framework-maestro>.
+The 7-layer form used below follows that canonical publication;
+practitioner write-ups sometimes vary layer labels slightly.
 
 The MAESTRO layers used here:
 
@@ -506,8 +506,6 @@ Automatic failures:
   <https://owasp.org/www-project-machine-learning-security-top-10/>.
 - MITRE — *ATLAS*.
   <https://atlas.mitre.org/>.
-- CSA — *MAESTRO: Multi-Agent Environment, Security, Threat, Risk,
-  and Outcome* framework reference.
-  <https://cloudsecurityalliance.org/>. <!-- needs-research: confirm
-  canonical publication URL for the MAESTRO 7-layer threat model
-  within Cloud Security Alliance's resource catalogue. -->
+- CSA — Ken Huang, *Agentic AI Threat Modeling Framework: MAESTRO*
+  (Cloud Security Alliance blog, 6 February 2025).
+  <https://cloudsecurityalliance.org/blog/2025/02/06/agentic-ai-threat-modeling-framework-maestro>.
